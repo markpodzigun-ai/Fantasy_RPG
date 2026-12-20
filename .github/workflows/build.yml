@@ -19,6 +19,7 @@ jobs:
         run: |
           mkdir -p www
           cp index.html www/index.html
+          cp *.svg *.png *.jpg *.webp www/ 2>/dev/null || true
           npm init -y
           npm install @capacitor/core @capacitor/cli @capacitor/android
           cat > capacitor.config.json <<'JSON'
